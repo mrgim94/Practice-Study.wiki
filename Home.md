@@ -15,4 +15,8 @@
  * 용어 2-1
 
 # 문서 링크
-[TEST] (https://github.com/mrgim94/Pracrice-Study)
+[TEST] (https://github.com/mrgim94/Practice-Study)
+
+[미생성 문서 1] (https://github.com/mrgim94/Practice-Study/wiki/미생성)
+
+[[미생성 문서 2]]
